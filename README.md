@@ -6,7 +6,7 @@
 
 | Project  | Description |
 | ------------- |-------------|
-| [Co-Maintainer](https://github.com/GroophyLifefor/co-maintainer) | repository-specific SKILL.md generator for helping maintainers |
+| [Co-Maintainer](https://github.com/GroophyLifefor/co-maintainer) | AI PR review tool, free, open-source, self-hosted |
 | [VFX Editor](https://github.com/GroophyLifefor/vfx-editor) | Advanced Video Player for VFX Experts |
 | [Expressjs perf-wg](https://github.com/expressjs/perf-wg) | Expressjs performance working group |
 | [Expressjs triage](https://github.com/expressjs) | Expressjs triage team     |
